@@ -39,7 +39,7 @@ export class AccessibilityScanner {
     const page = await context.newPage();
     
     try {
-      await page.goto(url, { waitUntil: 'networkidle', timeout: 30000 });
+      await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 30000 });
       
       // Take screenshot
       const screenshotName = `screenshot-${Date.now()}.png`;
